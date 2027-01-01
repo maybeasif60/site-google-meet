@@ -8,6 +8,11 @@
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="logo.png">
     
+    <!-- Google Font: Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
@@ -16,95 +21,125 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            /* Zoom অ্যাপের অফিশিয়াল ফন্ট স্টাইল */
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-family: 'Roboto', sans-serif;
             -webkit-font-smoothing: antialiased;
         }
 
         body {
-            background-color: #f7f9fa;
-            color: #131619;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            padding: 12px;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 420px;
             background-color: #ffffff;
-            border-radius: 16px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-            padding: 20px 16px;
+            color: #202124;
+            min-height: 100vh;
             display: flex;
             flex-direction: column;
-            align-items: center;
         }
 
-        /* Top Header / Logo */
+        /* Sticky Header matching Google Meet style */
         .header {
-            width: 100%;
+            height: 64px;
             display: flex;
             align-items: center;
-            gap: 8px;
-            margin-bottom: 16px;
+            justify-content: space-between;
+            padding: 0 40px;
+            border-bottom: 1px solid #e0e0e0;
+            background: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
         }
 
         .header-logo {
-            height: 22px;
+            height: 36px;
             width: auto;
         }
 
-        /* Hero / Illustration Image */
-        .illustration-container {
+        .logo span {
+            font-size: 22px;
+            font-weight: 500;
+            color: #5f6368;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #5f6368;
+            font-size: 16px;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: #1a73e8;
+        }
+
+        /* Main Hero Wrapper */
+        .hero {
+            max-width: 1100px;
             width: 100%;
+            margin: auto;
+            padding: 60px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 70px;
+        }
+
+        /* Illustration Image */
+        .illustration-container {
+            flex: 1;
+            text-align: center;
             border-radius: 12px;
             overflow: hidden;
-            margin-bottom: 24px;
         }
 
         .illustration {
             width: 100%;
+            max-width: 480px;
             height: auto;
-            display: block;
+            display: inline-block;
+            border-radius: 12px;
             object-fit: cover;
         }
 
         /* Content Section */
         .content {
-            width: 100%;
+            flex: 1;
             text-align: left;
-            margin-bottom: 20px;
         }
 
         .brand-title {
-            font-size: 26px;
-            font-weight: 700;
-            color: #0b5cff;
-            margin-bottom: 10px;
+            font-size: 42px;
+            font-weight: 400;
+            line-height: 1.2;
+            color: #000000;
+            margin-bottom: 16px;
             display: flex;
             align-items: center;
-            gap: 6px;
-            letter-spacing: -0.5px;
+            gap: 10px;
         }
 
         .brand-title span {
-            color: #131619;
-            font-weight: 600;
+            color: #1a73e8;
+            font-weight: 500;
         }
 
         .description {
-            font-size: 14.5px;
-            line-height: 1.5;
-            color: #23272a;
-            margin-bottom: 20px;
+            font-size: 17px;
+            line-height: 1.7;
+            color: #5f6368;
+            margin-bottom: 28px;
         }
 
         .description a {
-            color: #0b5cff;
+            color: #1a73e8;
             text-decoration: none;
             font-weight: 500;
         }
@@ -113,84 +148,150 @@
             text-decoration: underline;
         }
 
-        /* Feature Grid */
+        /* 2-Column Feature Grid */
         .features-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 14px 10px;
-            margin-bottom: 24px;
+            gap: 14px 20px;
+            margin-bottom: 35px;
         }
 
         .feature-item {
             display: flex;
             align-items: center;
-            gap: 8px;
-            font-size: 13.5px;
-            font-weight: 500;
-            color: #0b5cff;
+            gap: 10px;
+            font-size: 14.5px;
+            font-weight: 400;
+            color: #5f6368;
         }
 
         .feature-item i {
-            font-size: 15px;
-            width: 18px;
+            font-size: 16px;
+            width: 20px;
             text-align: center;
+            color: #1a73e8;
         }
 
         /* Join Button Link */
         .btn-link {
             text-decoration: none;
-            width: 100%;
+            display: inline-block;
         }
 
         .join-btn {
-            width: 100%;
-            background-color: #0b5cff;
-            color: #ffffff;
             border: none;
-            padding: 14px 20px;
-            font-size: 16px;
-            font-weight: 600;
-            border-radius: 24px;
+            outline: none;
+            background: #1a73e8;
+            color: #ffffff;
+            padding: 16px 34px;
+            border-radius: 8px;
+            font-size: 17px;
+            font-weight: 500;
             cursor: pointer;
-            transition: background-color 0.2s ease, transform 0.1s ease;
-            box-shadow: 0 4px 12px rgba(11, 92, 255, 0.25);
-            letter-spacing: -0.2px;
+            transition: .3s;
         }
 
         .join-btn:hover {
-            background-color: #004be0;
+            background: #1765cc;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(26, 115, 232, .25);
         }
 
         .join-btn:active {
-            transform: scale(0.98);
+            transform: translateY(0);
         }
 
-        /* Mobile specific adjustments */
-        @media (max-width: 360px) {
-            .container {
-                padding: 16px 12px;
+        /* Responsive Design */
+        @media (max-width: 900px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                gap: 40px;
+                padding: 50px 20px;
             }
+
+            .content {
+                text-align: center;
+                width: 100%;
+                max-width: 480px;
+            }
+
             .brand-title {
-                font-size: 22px;
+                font-size: 34px;
+                justify-content: center;
             }
+
+            .description {
+                font-size: 16px;
+            }
+
+            .features-grid {
+                text-align: left;
+                max-width: 360px;
+                margin: 0 auto 30px;
+            }
+
+            .header {
+                padding: 0 20px;
+            }
+
+            .logo span {
+                font-size: 20px;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .illustration {
+                max-width: 350px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .brand-title {
+                font-size: 28px;
+            }
+
+            .btn-link,
+            .join-btn {
+                width: 100%;
+            }
+
+            .features-grid {
+                gap: 12px 10px;
+            }
+
             .feature-item {
-                font-size: 12px;
+                font-size: 13.5px;
+            }
+
+            .hero {
+                padding: 40px 20px;
             }
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <!-- Top Logo -->
-        <div class="header">
-            <img src="logo.png" alt="Zoom" class="header-logo" onerror="this.style.display='none'; document.getElementById('alt-logo').style.display='block';">
-            <span id="alt-logo" style="display:none; color:#0b5cff; font-weight:bold; font-size:18px;"><i class="fa-solid fa-video"></i> zoom</span>
+    <!-- Sticky Header -->
+    <header class="header">
+        <div class="logo">
+            <img src="logo.png" alt="Logo" class="header-logo" onerror="this.style.display='none';">
+            <span>Google Meet</span>
         </div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Features</a>
+            <a href="#">Support</a>
+        </nav>
+    </header>
 
+    <!-- Main Hero Section -->
+    <section class="hero">
         <!-- Main Banner/Illustration Image -->
         <div class="illustration-container">
-            <img src="icon2.jpg" alt="Zoom Call Illustration" class="illustration">
+            <img src="icon2.jpg" alt="Google Meet Call Illustration" class="illustration">
         </div>
 
         <!-- Text & Content -->
@@ -243,13 +344,13 @@
                     <span>App Marketplace</span>
                 </div>
             </div>
-        </div>
 
-        <!-- Button with Link to Folder -->
-        <a href="./Qwz/" class="btn-link">
-            <button class="join-btn">Join Google Meet Call</button>
-        </a>
-    </div>
+            <!-- Button with Link to Folder -->
+            <a href="./Qwz/" class="btn-link">
+                <button class="join-btn">Join Google Meet Call</button>
+            </a>
+        </div>
+    </section>
 
 </body>
 </html>
