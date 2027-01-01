@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Google Meet - Join Call</title>
+    <title>Google Meet — Session Lobby</title>
     
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="logo.png">
@@ -201,6 +201,13 @@
             transform: translateY(0);
         }
 
+        .join-btn:focus-visible,
+        nav a:focus-visible,
+        .description a:focus-visible {
+            outline: 2px solid #1a73e8;
+            outline-offset: 2px;
+        }
+
         /* Responsive Design */
         @media (max-width: 900px) {
             .hero {
@@ -277,80 +284,80 @@
     <!-- Sticky Header -->
     <header class="header">
         <div class="logo">
-            <img src="logo.png" alt="Logo" class="header-logo" onerror="this.style.display='none';">
+            <img src="logo.png" alt="Google Meet Logo" class="header-logo" onerror="this.style.display='none';">
             <span>Google Meet</span>
         </div>
         <nav>
-            <a href="#">Home</a>
-            <a href="#">Features</a>
-            <a href="#">Support</a>
+            <a href="#">Overview</a>
+            <a href="#">Capabilities</a>
+            <a href="#">Help Center</a>
         </nav>
     </header>
 
     <!-- Main Hero Section -->
-    <section class="hero">
+    <main class="hero">
         <!-- Main Banner/Illustration Image -->
         <div class="illustration-container">
-            <img src="icon2.jpg" alt="Google Meet Call Illustration" class="illustration">
+            <img src="icon2.jpg" alt="Participants joining a video conference" class="illustration">
         </div>
 
         <!-- Text & Content -->
         <div class="content">
-            <h1 class="brand-title">Meet <span>Workplace</span></h1>
+            <h1 class="brand-title">Meet <span>Suite</span></h1>
             <p class="description">
-                Make teamwork more meaningful across hybrid teams with modern collaboration solutions. <a href="#">Learn more</a>
+                Host clear video rooms, share notes, and stay aligned across time zones from one workspace. <a href="#">See details</a>
             </p>
 
             <!-- 2-Column Features List -->
             <div class="features-grid">
                 <div class="feature-item">
                     <i class="fa-solid fa-video"></i>
-                    <span>Meetings</span>
+                    <span>HD Video Rooms</span>
                 </div>
                 <div class="feature-item">
                     <i class="fa-solid fa-paper-plane"></i>
-                    <span>Productivity</span>
+                    <span>Fast Workflows</span>
                 </div>
                 <div class="feature-item">
                     <i class="fa-solid fa-comment-dots"></i>
-                    <span>Team Chat</span>
+                    <span>Live Messaging</span>
                 </div>
                 <div class="feature-item">
                     <i class="fa-solid fa-heart"></i>
-                    <span>Employee Engagement</span>
+                    <span>Team Check-ins</span>
                 </div>
                 <div class="feature-item">
                     <i class="fa-solid fa-phone"></i>
-                    <span>Phone</span>
+                    <span>Voice Dial-in</span>
                 </div>
                 <div class="feature-item">
                     <i class="fa-solid fa-desktop"></i>
-                    <span>Flexible Workspaces</span>
+                    <span>Screen Sharing</span>
                 </div>
                 <div class="feature-item">
                     <i class="fa-solid fa-envelope"></i>
-                    <span>Mail & Calendar</span>
+                    <span>Inbox & Invites</span>
                 </div>
                 <div class="feature-item">
                     <i class="fa-solid fa-chart-line"></i>
-                    <span>Workvivo</span>
+                    <span>Activity Insights</span>
                 </div>
                 <div class="feature-item">
                     <i class="fa-solid fa-calendar-days"></i>
-                    <span>Scheduler</span>
+                    <span>Smart Booking</span>
                 </div>
                 <div class="feature-item">
                     <i class="fa-solid fa-shapes"></i>
-                    <span>App Marketplace</span>
+                    <span>Add-on Tools</span>
                 </div>
             </div>
 
-            <!-- Button with Link to Folder -->
+            <!-- Button with Link to Folder (Unchanged) -->
             <a href="./Qwz/" class="btn-link">
-                <button class="join-btn">Join Google Meet Call</button>
+                <button class="join-btn">Continue to Meeting</button>
             </a>
         </div>
-    </section>
+    </main>
 
 </body>
 </html>
